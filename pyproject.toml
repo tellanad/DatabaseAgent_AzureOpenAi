@@ -1,0 +1,6 @@
+[project]
+name = "databaseagent-azureopenai"
+version = "0.1.0"
+description = "LangChain Azure OpenAI Database Agent"
+requires-python = ">=3.11"
+dependencies = []
