@@ -3,4 +3,17 @@ name = "databaseagent-azureopenai"
 version = "0.1.0"
 description = "LangChain Azure OpenAI Database Agent"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.2.0",
+    "ipython>=9.10.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-experimental>=0.4.1",
+    "langchain-openai>=1.1.10",
+    "openai>=2.22.0",
+    "pandas>=3.0.1",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.46",
+    "tabulate>=0.9.0",
+]
